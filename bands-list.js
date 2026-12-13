@@ -1,3 +1,4 @@
+baseURL: https://szymonblackmetal.github.io/blackmetal/
 (function () {
     const grid = document.getElementById("bands-grid");
     const empty = document.getElementById("bands-empty");
